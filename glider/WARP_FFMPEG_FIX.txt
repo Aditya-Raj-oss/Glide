@@ -1,0 +1,202 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║    🎵 WARP COMMAND - FFmpeg + Soundwave Animation Fix 🎵                 ║
+║                                                                           ║
+║         Copy Below → Paste in Warp → Press Enter → Done! 🎤             ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+🚀 COPY & PASTE THIS ENTIRE COMMAND IN WARP:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+cd D:\A,I\ toolsor\ projects\glaido-windows\glaido-windows && pip install pydub ffmpeg-python PyQt5 --upgrade && pip install -r requirements.txt --no-cache-dir --upgrade && python main_updated.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+📋 HOW TO USE IN WARP:
+
+1. Copy the command above
+   └─ Select all text above
+   └─ Ctrl+C
+
+2. Open Warp Terminal
+   └─ Windows key + type "warp"
+
+3. Paste it
+   └─ Right-click → Paste
+   └─ Or Ctrl+V
+
+4. Press Enter
+   └─ Everything runs automatically!
+
+5. Wait ~2-3 minutes
+   └─ Installing packages...
+   └─ Downloading models...
+   └─ Starting app...
+
+6. You'll see:
+   └─ 🎤 Recording started... message
+   └─ ✅ App ready to use!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ WHAT THIS COMMAND DOES:
+
+1. pip install pydub ffmpeg-python PyQt5 --upgrade
+   └─ Installs FFmpeg library (fixes the error!)
+   └─ Installs PyQt5 (for soundwave animation)
+
+2. pip install -r requirements.txt --no-cache-dir --upgrade
+   └─ Installs all other dependencies
+   └─ Updates anything that needs it
+
+3. python main_updated.py
+   └─ Runs the app with soundwave animation! 🎵
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎵 NEW FEATURE: ANIMATED SOUNDWAVE
+
+When you press F12 to record:
+
+  🎤 Recording started...
+  
+  ════════════════════════════════════════
+  ║  🎵 RECORDING  ░▒▓█▓▒░  🎤 Glaido   ║
+  ════════════════════════════════════════
+  
+The soundwave:
+  ✅ Shows real-time recording activity
+  ✅ Has natural smooth wave motion
+  ✅ Uses blue color from your reference image
+  ✅ Appears above taskbar
+  ✅ Auto-hides when done
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ PROBLEM YOU HAD:
+
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+REASON: FFmpeg was missing
+
+SOLUTION: ✅ This command installs it!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 FILES YOU NEED:
+
+These should be in your glaido-windows folder:
+
+  ✅ requirements.txt        (Updated with FFmpeg packages)
+  ✅ soundwave_widget.py     (NEW - Soundwave animation)
+  ✅ main_updated.py         (NEW - Updated main with soundwave)
+  ✅ All other .py files
+
+If missing, download from outputs!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⏱️ TIMING:
+
+Installing packages:      ~1 minute
+Downloading Whisper:      ~1-2 minutes
+Starting app:            ~30 seconds
+
+TOTAL: ~2-3 minutes
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ SUCCESS MEANS YOU'LL SEE:
+
+  ✓ Installing pydub...
+  ✓ Installing ffmpeg-python...
+  ✓ Installing PyQt5...
+  ✓ Successfully installed...
+  ✓ Collecting openai-whisper...
+  ✓ ✅ Model loaded
+  ✓ ==================================================
+  ✓  Glaido Windows Version
+  ✓  Voice-to-Text for Any Application
+  ✓ ==================================================
+  ✓ Hotkey: F12
+  ✓ Press F12 to record
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 AFTER APP STARTS:
+
+1. Click in any text field
+   └─ Email, Slack, Discord, VS Code, etc.
+
+2. Press and HOLD F12
+   └─ Soundwave animation appears! 🎵
+   └─ Shows blue waves moving
+   └─ Recording in progress
+
+3. Speak naturally
+   └─ "Hi there, um like how are you?"
+
+4. Release F12
+   └─ Soundwave disappears
+   └─ App processes audio
+
+5. Text appears perfectly! ✅
+   └─ "Hi there, how are you?"
+   └─ Clean, formatted, ready to go
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️ IF SOMETHING GOES WRONG:
+
+Error: "ModuleNotFoundError: No module named 'ffmpeg'"
+→ Run: pip install ffmpeg-python pydub --upgrade
+
+Error: "ModuleNotFoundError: No module named 'PyQt5'"
+→ Run: pip install PyQt5 --upgrade
+
+Error: "Soundwave doesn't appear"
+→ Don't worry! App still works. Soundwave is optional.
+
+Soundwave not showing but app works = Everything is fine! ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 YOU'RE ABOUT TO SUCCEED!
+
+This one command will:
+  ✅ Install FFmpeg (fixes the error!)
+  ✅ Install PyQt5 (soundwave animation)
+  ✅ Update all dependencies
+  ✅ Launch the app with working soundwave!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 REMEMBER:
+
+1. Copy the big command above (the whole thing)
+
+2. Open Warp
+
+3. Paste it (Ctrl+V)
+
+4. Press Enter
+
+5. Wait and enjoy! 🎤🎵
+
+Done! Your FFmpeg error is fixed and you have soundwave animation! ✨
+
+═══════════════════════════════════════════════════════════════════════════

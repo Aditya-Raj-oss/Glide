@@ -1,0 +1,160 @@
+ARCHITECTURE UPDATE – SEAMLESS VOICE-TO-TEXT OVERLAY APP
+
+1. WHAT THE TARGET APP (GREEN OVERLAY) IS ACTUALLY DOING
+
+The app shown in the video is not switching between apps or integrating with GitHub, browsers, or editors directly.
+Instead, it works as an OS-level dictation companion.
+
+Key behaviors:
+- Always running in background (tray app).
+- Uses a floating overlay only for visual feedback.
+- Does NOT steal focus from the active app.
+- Uses clipboard + Ctrl+V to paste text into whatever app is currently focused.
+- Appears intelligent because Windows already knows the active window.
+
+2. CORE ILLUSION BEHIND SEAMLESS SWITCHING
+
+The app does NOT:
+- Detect app names
+- Track windows
+- Integrate per platform
+
+It DOES:
+- Let the user click anywhere (browser, editor, Notepad).
+- Paste text into the currently focused window using OS-level keystrokes.
+
+This creates the illusion of seamless cross-app intelligence.
+
+3. FINAL ARCHITECTURE (LOCK THIS)
+
+LAYERS:
+
+Presentation Layer (PyQt)
+- tray_ui.py
+- soundwave_widget.py
+- settings_window.py
+Purpose:
+- Visual feedback only
+- Emits signals
+- Never touches AI logic
+
+Application Layer (Controller)
+- app_controller.py / main.py
+Purpose:
+- Global state (idle / listening / processing)
+- Orchestrates the entire pipeline
+- Decides when to show/hide overlay
+
+AI Pipeline Layer
+- speech_recognition.py (Whisper)
+- text_polish.py (LLM / regex)
+Purpose:
+- Speech-to-text
+- Grammar cleanup
+- Meaning preservation
+- No UI or OS logic
+
+System Integration Layer
+- hotkey_listener.py
+- text_injector.py
+- autostart.py
+Purpose:
+- Hotkeys
+- Clipboard injection
+- Windows registry integration
+
+4. LISTENING STATE FLOW
+
+Hotkey Press:
+- Controller enters LISTENING state
+- Start mic
+- Show overlay animation
+
+Hotkey Release:
+- Immediately hide overlay
+- Stop mic
+- Start background thread:
+  - Whisper STT
+  - Local LLM polish
+  - Clipboard copy
+  - Ctrl+V injection
+
+UI never blocks while AI runs.
+
+5. FLOATING OVERLAY REQUIREMENTS (CRITICAL)
+
+The overlay window must:
+- Be frameless
+- Always on top
+- Click-through
+- Non-focusable
+- Invisible to Alt+Tab
+
+Required Qt flags:
+- FramelessWindowHint
+- WindowStaysOnTopHint
+- Tool
+- WA_ShowWithoutActivating
+- NoFocus policy
+
+6. LOCAL LLM STRATEGY
+
+Recommended models:
+- Ollama: phi3:mini (fast, clean grammar)
+- Ollama: llama3:8b (better meaning, slower)
+- LM Studio: 7B instruct models
+
+Prompt rules (lock this):
+- Preserve meaning
+- Remove fillers
+- Fix grammar and punctuation
+- Do not add new content
+- Output plain text only
+
+7. NO-PROCESSING-LAG FEEL
+
+Rules:
+- Hide overlay instantly on hotkey release
+- Run STT + LLM in background thread
+- Paste text when ready
+
+This removes the perception of delay.
+
+8. INSTALLER STRATEGY
+
+Deliverables:
+- GlaidoWindows.exe (PyInstaller, no console)
+- GlaidoSetup.exe (Inno Setup wizard)
+
+Installer responsibilities:
+- Copy files
+- Create shortcuts
+- Optional launch
+
+Installer must NOT:
+- Install Ollama
+- Download models
+- Modify GPU drivers
+
+9. WARP AI SAFE USAGE RULES
+
+Good prompts:
+- Refactor module without changing public API
+- Move processing to background thread
+- Add overlay behavior without touching AI logic
+
+Bad prompts:
+- Rewrite entire project
+- Optimize everything
+
+10. EXECUTION ORDER (DO NOT SKIP)
+
+1. Finalize AI pipeline
+2. Freeze config structure
+3. Lock controller logic
+4. Polish overlay UI
+5. Build EXE
+6. Build installer
+
+This document represents the final architecture direction.
+Do not deviate unless a new feature requires it.

@@ -1,21 +1,52 @@
-MIT License
+Glide Non-Commercial License
+Version 1.0 – 2026-01-01
 
 Copyright (c) 2026 Aditya-Raj-oss
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and associated documentation files (the "Software"), to:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+    • use the Software for personal, educational, or non-commercial purposes;
+    • copy and modify the Software for personal, educational, or non-commercial
+      purposes;
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+subject to the following conditions:
+
+1. Non-Commercial Use Only
+   You may NOT use the Software, in whole or in part, for any commercial
+   purpose without prior written permission from the copyright holder.
+   "Commercial purpose" means use that is intended for or directed toward
+   commercial advantage or monetary compensation, including use by or on
+   behalf of a company, organization, or paid client.
+
+2. Redistribution
+   You may redistribute the Software (in original or modified form) for
+   non-commercial purposes only, provided that:
+   • this license text is included in all copies or substantial portions of
+     the Software; and
+   • you clearly indicate any changes you have made.
+
+3. No Sublicensing for Commercial Use
+   You may not sublicense, sell, or otherwise provide the Software to any
+   third party under terms that permit commercial use.
+
+4. Commercial Licensing
+   Commercial use of the Software is only allowed under a separate commercial
+   license agreement obtained from the copyright holder. To inquire about
+   commercial licensing, contact the author via the contact information
+   provided in the project documentation or repository.
+
+5. Third-Party Components
+   This Software depends on third-party libraries and tools, each of which is
+   licensed under its own terms. Nothing in this license is intended to alter
+   or restrict the terms of any third-party license. You must comply with all
+   applicable third-party licenses when using this Software.
+
+6. No Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
